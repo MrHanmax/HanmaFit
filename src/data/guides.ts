@@ -16,7 +16,7 @@ export const guides: Guide[] = [
   {
     slug: 'best-gym-in-karachi',
     title: 'Best Gym in Karachi: How to Choose One That Actually Works',
-    seoTitle: 'Best Gym in Karachi (2026): How to Choose the Right One',
+    seoTitle: 'Best Gym in Karachi (2027): How to Choose the Right One',
     description: 'Looking for the best gym in Karachi? What actually matters: coaching, timings, women only hours, physio, honest prices and real reviews. Plus how Hanma compares.',
     lede: 'Karachi has hundreds of gyms, from big chains in DHA and Clifton to studios in Gulshan, Johar and North Nazimabad. The best gym is not the one with the most machines. It is the one where you keep showing up and keep improving. Here is how to judge any gym in Karachi before you pay.',
     published: '2026-11-03',
@@ -83,7 +83,7 @@ export const guides: Guide[] = [
   {
     slug: 'gym-fees-gulistan-e-johar',
     title: 'Gym Fees in Gulistan e Johar: What You Actually Pay',
-    seoTitle: 'Gym Fees in Gulistan e Johar, Karachi (2026 Guide)',
+    seoTitle: 'Gym Fees in Gulistan e Johar, Karachi (2027 Guide)',
     description: 'What gym membership costs in Gulistan e Johar, Karachi: monthly vs quarterly, admission fees, personal training and what to check before you pay.',
     lede: 'Gym prices in Johar are easy to compare on paper and hard to compare in real life. Here is how fees usually work, what Hanma charges, and the questions worth asking any gym before you pay.',
     published: '2026-10-19',
@@ -132,7 +132,7 @@ export const guides: Guide[] = [
   {
     slug: 'ladies-gym-gulistan-e-johar',
     title: 'Ladies Gym in Gulistan e Johar: How to Choose One',
-    seoTitle: 'Ladies Gym in Gulistan e Johar: How to Choose (2026)',
+    seoTitle: 'Ladies Gym in Gulistan e Johar: How to Choose (2027)',
     description: 'Looking for a ladies gym in Gulistan e Johar? What to check: women only hours, a female coach, classes and privacy, plus what Hanma offers women.',
     lede: 'For many women in Johar, the gym itself is not the hard part. Finding one where you feel comfortable is. These are the things that matter most, and how Hanma handles each.',
     published: '2026-10-19',
@@ -224,7 +224,7 @@ export const guides: Guide[] = [
   {
     slug: 'female-gym-evening-gulistan-e-johar',
     title: 'Female Gym in Gulistan e Johar After Work: Evening Options',
-    seoTitle: 'Female Gym in Gulistan e Johar in the Evening (2026)',
+    seoTitle: 'Female Gym in Gulistan e Johar in the Evening (2027)',
     description: 'Can women train in Gulistan e Johar after work? Evening options at Hanma: a women only class 5 to 6 pm and a female coach on the floor 6 to 8 pm.',
     lede: 'Most ladies timings in Johar end in the afternoon, which does not help if you work or study until 5. Here is what to look for in an evening gym, and how women train at Hanma after work.',
     published: '2026-11-02',
