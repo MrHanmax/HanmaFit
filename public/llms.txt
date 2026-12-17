@@ -27,16 +27,28 @@
 - Admission: 5,000 once, on monthly plans only; quarterly plans have no admission fee
 - First session free
 
+## Hanma Health prices (PKR)
+- Health programme: 15,000 (assessment, diet plan and 4 follow ups)
+- Clinical diet plan: 7,500
+- Nutrition consultation: 3,000 a session
+- Physiotherapy: by appointment
+
 ## Pages
 - [Home](https://hanmafit.com/)
 - [Prices](https://hanmafit.com/pricing)
 - [Programmes](https://hanmafit.com/services)
 - [Women only sessions](https://hanmafit.com/services/women-only)
 - [Personal training](https://hanmafit.com/services/personal-training)
+- [Group training](https://hanmafit.com/services/group-classes)
 - [MMA](https://hanmafit.com/services/mma)
 - [Physio and diet plans](https://hanmafit.com/services/hanma-health)
 - [Coaches](https://hanmafit.com/about)
 - [Guides](https://hanmafit.com/guides)
 - [How to choose the best gym in Karachi](https://hanmafit.com/guides/best-gym-in-karachi)
+- [Gym fees in Gulistan e Johar](https://hanmafit.com/guides/gym-fees-gulistan-e-johar)
+- [Ladies gym in Gulistan e Johar](https://hanmafit.com/guides/ladies-gym-gulistan-e-johar)
+- [Female gym in Gulistan e Johar in the evening](https://hanmafit.com/guides/female-gym-evening-gulistan-e-johar)
+- [Personal trainer in Karachi, the first month](https://hanmafit.com/guides/personal-trainer-karachi-first-month)
+- [Member results](https://hanmafit.com/testimonials)
 - [Contact and directions](https://hanmafit.com/contact)
 - [Calorie and macro calculator](https://hanmafit.com/calculator): maintenance calories, a phase by phase plan and macros, by Fawad Haris

@@ -16,9 +16,9 @@ export const business = {
   instagramHandle: '@hanma.pk',
   area: 'Gulistan e Johar, Karachi',
   addressLine: 'Manzoor Street, Gulistan e Johar, Karachi',
-  // From the Google Business Profile, October 2026. Update when it changes.
+  // From the Google Business Profile, December 2026. Update when it changes.
   googleRating: 4.7,
-  googleReviewCount: 125,
+  googleReviewCount: 136,
   mapsUrl: 'https://maps.google.com/?cid=12753312071920417619',
   reviewUrl: 'https://g.page/r/CWX-7K63JRtGEAI/review',
   mapEmbed:
